@@ -1,0 +1,32 @@
+
+{
+  "Section_0_Introduction_NLD": "Specification for compact Natural Language Dimensionality instructions.",
+  "Section_3_Byte_Opcodes": {
+    "Core_NLD_State_Opcodes": [
+        {
+            "NLD_OPCODE": {
+                "MNEMONIC_NLD": "CREATE",
+                "DESCRIPTION_NLD": "Creates a new NLD entity."
+            }
+        },
+        {
+            "NLD_OPCODE": {
+                "MNEMONIC_NLD": "SET",
+                "DESCRIPTION_NLD": "Sets a property of an NLD entity."
+            }
+        },
+        {
+            "NLD_OPCODE": {
+                "MNEMONIC_NLD": "QUERY",
+                "DESCRIPTION_NLD": "Queries a property of an NLD entity."
+            }
+        },
+        {
+            "NLD_OPCODE": {
+                "MNEMONIC_NLD": "LIST",
+                "DESCRIPTION_NLD": "Lists available entities or properties."
+            }
+        }
+    ]
+  }
+}

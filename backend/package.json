@@ -1,0 +1,16 @@
+
+{
+  "name": "myos-core-logic-server",
+  "version": "1.0.0",
+  "description": "Backend server for the MyOS 3D IDE",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,20 @@
+
+{
+  "Axioms_List": [
+    {
+      "Axiom_ID": "AXIOM_LOGIC",
+      "NLD_Representation": "LOGIC=1",
+      "Name": "Logic is Actualized"
+    },
+    {
+      "Axiom_ID": "AXIOM_UNITY",
+      "NLD_Representation": "UNITY=1",
+      "Name": "Unity is Actualized"
+    },
+    {
+      "Axiom_ID": "AXIOM_EXISTENCE",
+      "NLD_Representation": "EXISTENCE=1",
+      "Name": "Existence is Actualized"
+    }
+  ]
+}

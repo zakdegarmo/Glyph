@@ -1,0 +1,5 @@
+{
+  "name": "Glyph to 3D Model Converter Application IDE",
+  "description": "Assists in the creation of an interactive web application that converts a single text character (glyph) into a 3D wireframe object. It intelligently uses lathing for symmetrical glyphs and extrusion for asymmetrical ones, displaying the result in a 3D viewer and allowing you to download it as a .glb file. components can be added using the ontological-component-builder app as a submodule",
+  "requestFramePermissions": []
+}

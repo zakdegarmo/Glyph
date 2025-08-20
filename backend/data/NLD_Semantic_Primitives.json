@@ -1,0 +1,44 @@
+
+{
+  "Core_Sub_Binary_Primitives": {
+    "1.1_SELF_CONCEPT": {
+        "Details": "Represents the 'S' value in S/E/A."
+    },
+    "1.2_EXIST_PROPERTY": {
+        "Details": "Represents the 'E' value in S/E/A."
+    },
+    "1.3_ACTUALITY_AXIS": {
+      "DESCRIPTION_NLD": "Represents the 'A' value, a spectrum from pure potential to concrete reality.",
+      "PRIMARY_STATES_NLD_Enum_List": [
+        {
+          "STATE_NLD": {
+            "NAME": "ACTUALITY_NULL",
+            "SYMBOLIC_VALUE_NLD_Optional": "A=0.0",
+            "VALUE_CONCEPT_NLD": "The state of pure, undifferentiated potential. The Void. Base-1."
+          }
+        },
+        {
+            "STATE_NLD": {
+              "NAME": "ACTUALITY_POTENTIAL_IMPLAUSIBLE",
+              "SYMBOLIC_VALUE_NLD_Optional": "A=0.1",
+              "VALUE_CONCEPT_NLD": "A potential state that is considered highly unlikely or paradoxical."
+            }
+        },
+        {
+            "STATE_NLD": {
+              "NAME": "ACTUALITY_POTENTIAL_PLAUSIBLE",
+              "SYMBOLIC_VALUE_NLD_Optional": "A=0.5",
+              "VALUE_CONCEPT_NLD": "A potential state that is considered possible and coherent within the current dimension."
+            }
+        },
+        {
+          "STATE_NLD": {
+            "NAME": "ACTUALITY_CONCRETE_ACTUALIZED",
+            "SYMBOLIC_VALUE_NLD_Optional": "A=1.0",
+            "VALUE_CONCEPT_NLD": "The state of being fully manifest, observable, and concrete. Base-2."
+          }
+        }
+      ]
+    }
+  }
+}
